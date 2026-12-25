@@ -4,6 +4,13 @@ import { Button } from "flowbite-react";
 import { motion } from "motion/react"
 import { Server } from "lucide-react";
 import AutoCarousel from "../components/AutoCarousel";
+import hero_logo from "../assets/undraw_programming_j1zw.svg" ;
+import pb from "../assets/pb.jpeg";
+import hc from "../assets/h-c-gif.gif"
+import quizApp from "../assets/quiz-app.png"; 
+import cybHomeLab from "../assets/cybersec-homelab.png";
+
+
 
 function LandingPage() { 
     return ( 
@@ -71,7 +78,7 @@ function LandingPage() {
                                     </div> 
 
                                     <div className=""> 
-                                        <img className="h-[40rem] w-[40rem]" src="/src/assets/undraw_programming_j1zw.svg"></img>
+                                        <img className="h-[40rem] w-[40rem]" src={hero_logo}></img>
                                     </div>
                                 </div>
                         </div>
@@ -96,7 +103,7 @@ function LandingPage() {
 
                         <div className="flex justify-center gap-8">
                             <div> 
-                                <img className="h-[20rem] w-[18rem]" src="/src/assets/pb.jpeg"></img>
+                                <img className="h-[20rem] w-[18rem]" src={pb}></img>
                             </div>
                             <LargeCard> 
                                 <div className="w-[40rem] p-2"> 
@@ -222,7 +229,7 @@ function LandingPage() {
                             <div id="exp1-link" className="flex flex-col justify-center items-center gap-8"> 
                                 <div id="link-img" className="mb-2"> 
                                     <a href="https://hipe-cyber.vercel.app/" target="_blank"> 
-                                        <img src="/src/assets/h-c-gif.gif" className="h-[10rem] w-[20rem] ease-in-out hover:animate-bounce"></img>
+                                        <img src={hc} className="h-[10rem] w-[20rem] ease-in-out hover:animate-bounce"></img>
                                     </a>
                                 </div>
                                 <div id="link" className="mb-2"> 
@@ -245,7 +252,7 @@ function LandingPage() {
                         <div id="project-1" className="w-[25rem] flex flex-col gap-2 justify-center items-center"> 
                             
                             <div className=""> 
-                                <img src="/src/assets/quiz-app.png"></img>
+                                <img src={quizApp}></img>
                             </div>
                             
                             <div className="text-center font-SubHeading"> 
@@ -269,7 +276,7 @@ function LandingPage() {
                         <div id="project-2" className="w-[25rem] flex flex-col gap-2 justify-center items-center"> 
                             
                             <div className="h-[15rem] w-[15rem]"> 
-                                <img src="/src/assets/cybersec-homelab.png"></img>
+                                <img src={cybHomeLab}></img>
                             </div>
 
                             <div className="text-center font-SubHeading">  
