@@ -2,6 +2,7 @@ import LargeCard from "../components/LargeCard";
 import { Copyright } from 'lucide-react';
 import { Button } from "flowbite-react";
 import { motion } from "motion/react"
+import { Server } from "lucide-react";
 import AutoCarousel from "../components/AutoCarousel";
 
 function LandingPage() { 
@@ -284,6 +285,9 @@ function LandingPage() {
                         </div>
 
                         <div id="project-3" className="w-[25rem] flex flex-col gap-2 justify-center items-center">
+                            <div className="h-[15rem] w-[15rem]"> 
+                                <Server size={32} color={"#f3eff5"}/>
+                            </div>
                             <div className="text-center font-SubHeading"> 
                                 <h2 className="text-[#f3eff5] text-2xl">IT Home Lab - Active Directory</h2>
                             </div>
@@ -297,7 +301,7 @@ function LandingPage() {
                                 <div> 
                                     <ul> 
                                         <li className="text-[#f3eff5]"> Adding new users to a domain </li>
-                                        <li className="text-[#f3eff5]"> </li>
+                                        <li className="text-[#f3eff5]"> Configured DNS, static IP addressing, and AD-based user account and access management. </li>
                                         <li className="text-[#f3eff5]"> </li>
                                     </ul>
                                 </div>
@@ -319,7 +323,7 @@ function LandingPage() {
 
                                 <div className="pt-2 pb-2"> 
                                     <label for="name" className="text-[#f3eff5] font-SubHeading text-2xl"> Name: </label> 
-                                    <input type = "text" className="text-[#f3eff5] border-white/30 font-text text-xl w-full pt-2 pb-2 pl-4 pr-4" id="contact-name" placeholder="Enter your name."></input>   
+                                    <input type = "text" className="text-[#f3eff5] font-text text-xl w-full pt-2 pb-2 pl-4 pr-4" id="contact-name" placeholder="Enter your name."></input>   
                                 </div>
                                 <div className="pt-2 pb-2"> 
                                     <label for="email" className="text-[#f3eff5] font-SubHeading text-2xl">Email:</label> 
