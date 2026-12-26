@@ -9,10 +9,31 @@ import pb from "../assets/pb.jpeg";
 import hc from "../assets/h-c-gif.gif"
 import quizApp from "../assets/quiz-app.png"; 
 import cybHomeLab from "../assets/cybersec-homelab.png";
+import { useState } from "react";
 
 
 
 function LandingPage() { 
+    const [status, setStatus] = useState("idle");
+
+    const handleSubmit = async (e) => {
+    e.preventDefault();
+    setStatus("sending");
+    const data = new FormData(e.target);
+    try {
+        const res = await fetch("/", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams(data).toString(),
+        });
+        setStatus(res.ok ? "success" : "error");
+        if (res.ok) e.target.reset();
+    } catch {
+        setStatus("error");
+    }
+    };
+
+
     return ( 
             <> 
                 <header className="flex justify-between bg-[#02010a] pt-8 pb-8 pl-8 pr-8"> 
@@ -377,40 +398,76 @@ function LandingPage() {
 
                 </section> 
 
-                <section id="contact" className="  pt-16 pb-16 min-h-screen flex justify-center items-center"> 
+                <section id="contact" className="pt-16 pb-16 min-h-screen flex justify-center items-center">
                     <div id="form-container" className="bg-[#02010a] h-full w-full max-w-[50rem]">
-                    
-                        <form name="contact-me" method="POST" data-netlify="true" className="min-h-[18rem] font-Text bg-linear-to-b from-[#192BC2] to-[#0e0e52] rounded-xl p-2 flex flex-col"> 
-                            <div id="form-content"> 
-                                <div> 
-                                    <h1 className="font-Heading font-bold text-5xl text-[#f3eff5] text-center">Contact Me</h1>
-                                </div> 
 
-                                <div className="pt-2 pb-2"> 
-                                    <label for="name" className="text-[#f3eff5] font-SubHeading text-2xl"> Name: </label> 
-                                    <input type = "text" className="text-[#f3eff5] font-text text-xl w-full pt-2 pb-2 pl-4 pr-4" id="contact-name" placeholder="Enter your name."></input>   
-                                </div>
-                                <div className="pt-2 pb-2"> 
-                                    <label for="email" className="text-[#f3eff5] font-SubHeading text-2xl">Email:</label> 
-                                    <input type = "text" className="text-[#f3eff5] font-text text-xl w-full pt-2 pb-2 pl-4 pr-4" id="contact-email" placeholder="Enter your email address."></input>   
-                                </div>
-                                <div className="pt-2 pb-2"> 
-                                    <label for ="message" className="text-[#f3eff5] font-SubHeading text-2xl">Message:</label>
-                                    <input type = "text " className="text-[#f3eff5] font-text text-xl w-full pt-2 pb-2 pl-4 pr-4" id="contact-message" placeholder="Enter your message."></input>    
-                                </div>
-                                <div className="flex justify-end pt-2 pb-2"> 
-                                    <button  
-                                             className="bg-[#f3eff5] rounded-xl h-fit w-fit px-4 py-2"
-                                            type="submit"> 
-                                                Send 
-                                    </button>    
-                                </div>       
+                        <form
+                        name="contact-me"
+                        method="POST"
+                        onSubmit={handleSubmit}
+                        className="min-h-[18rem] font-Text bg-linear-to-b from-[#192BC2] to-[#0e0e52] rounded-xl p-2 flex flex-col"
+                        >
+                        <input type="hidden" name="form-name" value="contact-me" />
+                        <p hidden>
+                            <label>Don't fill this out: <input name="bot-field" /></label>
+                        </p>
+
+                        <div id="form-content">
+                            <div>
+                            <h1 className="font-Heading font-bold text-5xl text-[#f3eff5] text-center">Contact Me</h1>
                             </div>
-                            
+
+                            <div className="pt-2 pb-2">
+                            <label htmlFor="contact-name" className="text-[#f3eff5] font-SubHeading text-2xl">Name:</label>
+                            <input
+                                name="contact-name"
+                                type="text"
+                                required
+                                id="contact-name"
+                                placeholder="Enter your name."
+                                className="text-[#f3eff5] font-Text text-xl w-full py-2 px-4 bg-transparent border border-[#f3eff5]/40 rounded"
+                            />
+                            </div>
+
+                            <div className="pt-2 pb-2">
+                            <label htmlFor="contact-email" className="text-[#f3eff5] font-SubHeading text-2xl">Email:</label>
+                            <input
+                                name="contact-email"
+                                type="email"
+                                required
+                                id="contact-email"
+                                placeholder="Enter your email address."
+                                className="text-[#f3eff5] font-Text text-xl w-full py-2 px-4 bg-transparent border border-[#f3eff5]/40 rounded"
+                            />
+                            </div>
+
+                            <div className="pt-2 pb-2">
+                            <label htmlFor="contact-message" className="text-[#f3eff5] font-SubHeading text-2xl">Message:</label>
+                            <textarea
+                                name="contact-message"
+                                rows={4}
+                                required
+                                id="contact-message"
+                                placeholder="Enter your message."
+                                className="text-[#f3eff5] font-Text text-xl w-full py-2 px-4 bg-transparent border border-[#f3eff5]/40 rounded"
+                            />
+                            </div>
+
+                            <div className="flex justify-end items-center gap-4 pt-2 pb-2">
+                            {status === "success" && <p className="text-[#f3eff5]">Thanks, I'll get back to you.</p>}
+                            {status === "error" && <p className="text-[#f3eff5]">Something went wrong. Please try again.</p>}
+                            <button
+                                type="submit"
+                                disabled={status === "sending"}
+                                className="bg-[#f3eff5] rounded-xl h-fit w-fit px-4 py-2"
+                            >
+                                {status === "sending" ? "Sending..." : "Send"}
+                            </button>
+                            </div>
+                        </div>
                         </form>
                     </div>
-
-                </section>
+                    </section>
 
                 <footer  className="bg-[#02010a]  pt-8 pb-16"> 
                     <div className="flex gap-2 justify-center items-center"> 
