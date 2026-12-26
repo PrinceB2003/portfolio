@@ -108,10 +108,11 @@ function LandingPage() {
                             <LargeCard> 
                                 <div className="w-[40rem] p-2"> 
                                     <p className="text-[#f3eff5] font-medium font-Text text-xl">  
-                                    I'm a computer science student at Queens College with a strong passion for front-end development and cybersecurity.  
-                                    As a technology intern at theHIPE, I designed and developed a community web page focused on cybersecurity using React and Tailwind CSS.  
-                                    I’ve also built responsive web apps and gained hands-on experience through cybersecurity fellowships, working with tools like Splunk, Wireshark, and Kali Linux. 
-                                    I enjoy creating secure, user-friendly digital experiences that blend strong design with technical depth.   </p>
+                                    I'm a Computer Science graduate with experience in front-end development, cybersecurity, and data processing. 
+                                    I enjoy building responsive web applications using React and Tailwind CSS. Through internships, fellowships, and personal projects, I've gained hands-on experience with web development and cybersecurity tools such as Splunk, Wireshark, and Kali Linux.
+                                    In my current role, I process and review high volumes of data while maintaining a 97%+ accuracy rate.  
+                                    This has strengthened my attention to detail, problem-solving, and time management skills.  
+                                    I'm continuing to develop my technical skills and explore opportunities in IT, front-end development, and cybersecurity.   </p>
                                 </div>
                             </LargeCard>
                         </div>
@@ -186,61 +187,118 @@ function LandingPage() {
                 <section id="experience" className="bg-[#02010a] pt-16 pb-16 min-h-screen w-[100%]">
                     <div className="mb-8 " > 
                         <h1 className="font-Heading font-bold text-5xl text-[#f3eff5] text-center"> My Experience</h1>
-                    </div>    
+                    </div>
+
+                    <div id="exp-container" className="flex flex-col justify-center items-center gap-8"> 
+                        <div id="exp-2-container" className="flex justify-center items-center gap-8"> 
+                            <div id="exp2-info" className="w-[50%] max-w-[75%] bg-linear-to-b from-[#192BC2] to-[#0e0e52] rounded-xl p-4"> 
+                                    <div className="mb-2"> 
+                                        <h2 className="font-SubHeading font-bold text-3xl text-[#f3eff5]">Processing Specialist - Supporting Verra Mobility </h2>
+                                    </div> 
+                                    <div className="mb-2"> 
+                                        <p className="font-Text font-semibold text-xl text-[#f3eff5]">March 2026 - Present</p>
+                                    </div> 
+                                    <div className="mb-2"> 
+                                        <h2 className="font-SubHeading font-bold text-xl text-[#f3eff5]"> What I do:</h2>
+                                    </div> 
+                                
+                                    <div> 
+                                        <ul className=""> 
+                                            <li> 
+                                                <p className="font-Text text-[#f3eff5]"> Process 1000+ traffic violation events daily (bus lane, red light violations), maintaining a 97%+ quality accuracy score while meeting strict daily
+                                                                                         production deadlines. 
+                                                </p>  
+                                            </li>
+
+                                            <li>  
+                                                <p className="font-Text text-[#f3eff5]">
+                                                    Perform data entry, document auditing, and quality control across all processed records, working quickly and efficiently to sustain high-volume
+                                                    output without sacrificing accuracy.
+                                                </p>
+                                            </li> 
+
+                                            <li>  
+                                                <p className="font-Text text-[#f3eff5]"> 
+                                                    Conduct Verify Notice (VN) reviews of events processed by fellow specialists, ensuring department-wide accuracy standards are consistently met
+                                                    on time.
+                                                </p>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>    
+                        
+                        </div>
+
                         <div id="exp-1-container" className="flex justify-center items-center gap-8  "> 
-                            <div id="exp1-info" className="w-[50%] max-w-[75%] bg-linear-to-b from-[#192BC2] to-[#0e0e52] rounded-xl p-4"> 
-                                <div className="mb-2"> 
-                                    <h2 className="font-SubHeading font-bold text-3xl text-[#f3eff5]">Technology Intern at theHipe </h2>
-                                </div> 
-                                <div className="mb-2"> 
-                                    <p className="font-Text font-semibold text-xl text-[#f3eff5]">July 2025 - December 2025</p>
-                                </div> 
-                                <div className="mb-2"> 
-                                    <h2 className="font-SubHeading font-bold text-xl text-[#f3eff5]"> What I worked on:</h2>
-                                </div> 
-                                <div className="mb-2"> 
-                                    
-                                    <p className="font-Text text-[#f3eff5]">HIPE-Cyber is a comprehensive community platform designed exclusively for CUNY students to engage with cybersecurity through discussion forums, real-time security news and events, networking opportunities, and collaborative learning resources that foster both academic growth and professional development in the field. </p>
-                                </div>
-                                <div> 
-                                    <ul className=""> 
-                                        <li> 
-                                            <p className="font-Text text-[#f3eff5]"> Building a cybersecurity-focused community platform for 200,000+ CUNY students using React and Tailwind CSS,
-                                                 troubleshooting development issues and ensuring platform functionality. 
-                                            </p>  
-                                        </li>
+                            <div id="exp1-info" className=" flex w-[50%] max-w-[75%] bg-linear-to-b from-[#192BC2] to-[#0e0e52] rounded-xl p-4"> 
+                                <div id="exp-1-text" className="w-[50%] l-[75%]">  
+                                    <div className="mb-2"> 
+                                        <h2 className="font-SubHeading font-bold text-3xl text-[#f3eff5]">Technology Intern at theHipe </h2>
+                                    </div> 
+                                    <div className="mb-2"> 
+                                        <p className="font-Text font-semibold text-xl text-[#f3eff5]">July 2025 - December 2025</p>
+                                    </div> 
+                                    <div className="mb-2"> 
+                                        <h2 className="font-SubHeading font-bold text-xl text-[#f3eff5]"> What I worked on:</h2>
+                                    </div> 
+                                    <div className="mb-2"> 
+                                        
+                                        <p className="font-Text text-[#f3eff5]">HIPE-Cyber is a cybersecurity community platform designed for 200,000+ CUNY students. It provides discussion forums, security news, events, networking, and collaborative learning resources. </p>
+                                    </div>
+                                    <div> 
+                                        <ul className=""> 
+                                            <li> 
+                                                <p className="font-Text text-[#f3eff5]"> Developed the platform using React and Tailwind CSS.
+                                                </p>  
+                                            </li>
 
-                                        <li>  
-                                            <p className="font-Text text-[#f3eff5]">
-                                                Gathered feedback from other interns to identify user experience issues and updated platform features based on their input and testing.
-                                            </p>    
-                                        </li> 
+                                            <li>  
+                                                <p className="font-Text text-[#f3eff5]">
+                                                   Collaborated with interns to gather feedback and improve user experience.
+                                                </p>    
+                                            </li> 
 
-                                        <li>  
-                                            <p className="font-Text text-[#f3eff5]"> 
-                                                Designing and refining the user interface, focusing on accessibility and usability for a diverse student audience while 
-                                                troubleshooting visual inconsistencies and interface issues to ensure optimal user experience.
-                                            </p>
-                                        </li>
-                                    </ul>
-                                </div>
-                            </div>
+                                            <li>  
+                                                <p className="font-Text text-[#f3eff5]"> 
+                                                    Designed and refined the interface for accessibility and usability while troubleshooting UI and development issues.
+                                                </p>
+                                            </li>
+                                        </ul>
+                                    </div>
+                            </div>   
 
-                            <div id="exp1-link" className="flex flex-col justify-center items-center gap-8"> 
-                                <div id="link-img" className="mb-2"> 
-                                    <a href="https://hipe-cyber.vercel.app/" target="_blank"> 
-                                        <img src={hc} className="h-[10rem] w-[20rem] ease-in-out hover:animate-bounce"></img>
-                                    </a>
-                                </div>
+                            <div id="exp-1-image" className="w-[50%] flex flex-col justify-center items-center" >    
+                                <div id="exp1-link" className="flex flex-col justify-center items-center gap-8"> 
+                                    <div id="link-img" className="mb-2"> 
+                                        <a href="https://hipe-cyber.vercel.app/" target="_blank"> 
+                                            <img src={hc} className="h-[10rem] w-[20rem] ease-in-out hover:animate-bounce"></img>
+                                        </a>
+                                    </div>
                                 <div id="link" className="mb-2"> 
                                     <a href="https://hipe-cyber.vercel.app/" target="_blank" className="font-Text text-[#f3eff5] bg-[#0066FF] p-2 rounded-lg hover:bg-[#1e40af]"> 
                                         Vist Hipe-Cyber 
                                     </a>
                                 </div>
                             </div>
+                        </div>
+
+                            </div>
+
+                            {/* <div id="exp1-link" className="flex flex-col justify-center items-center gap-8">  */}
+                                {/* <div id="link-img" className="mb-2"> 
+                                    <a href="https://hipe-cyber.vercel.app/" target="_blank"> 
+                                        <img src={hc} className="h-[10rem] w-[20rem] ease-in-out hover:animate-bounce"></img>
+                                    </a>
+                                </div> */}
+                                {/* <div id="link" className="mb-2"> 
+                                    <a href="https://hipe-cyber.vercel.app/" target="_blank" className="font-Text text-[#f3eff5] bg-[#0066FF] p-2 rounded-lg hover:bg-[#1e40af]"> 
+                                        Vist Hipe-Cyber 
+                                    </a>
+                                </div> */}
+                            {/* </div> */}
 
                         </div>
-                     
+                     </div>
                 </section> 
             </motion.div>
                 <section id="projects" className="bg-[#02010a] pt-16 pb-16 min-h-screen w-[100%]"> 
